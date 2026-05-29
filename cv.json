@@ -2,7 +2,7 @@
   "basics": {
     "name": "Iván Barrientos Lema",
     "label": "Full Stack Developer",
-    "image": "/me.png",
+    "image": "/me.webp",
     "email": "ivan.barrientos.lema@gmail.com",
     "url": "https://ivanbarlem.com",
     "summary": "I have strong foundation in diverse technologies honning my skills in crafting effective solutions. I am a self-motivated professional with a strong work ethic and a commitment to excellence. I am a fast learner and a team player who thrives in a collaborative environment. I am passionate about web development and I am always looking for new challenges and opportunities to grow. I am a quick learner and I am always looking for new technologies to learn and master.",
@@ -315,7 +315,7 @@
     },
     {
       "name": "Pk-Pharm",
-      "status": "offline",
+      "status": "online",
       "description": "Precision platform for customized drug dosing.",
       "highlights": [
         "Health",
@@ -323,7 +323,7 @@
         "Web Development",
         "Awarded project"
       ],
-      "url": "https://ruc.udc.es/dspace/handle/2183/33593"
+      "url": "https://pkpdrugs.ivanbarlem.com"
     },
     {
       "name": "CV",
@@ -336,20 +336,6 @@
       ],
       "url": "https://cv.ivanbarlem.com",
       "github": "https://github.com/ivanbarlem/cv"
-    },
-    {
-      "name": "Caderno",
-      "status": "wip",
-      "description": "Tool for wikis, notes, documentation and information organization in general. Based on Markdown and inspired by Notion and Obsidian.",
-      "highlights": [
-        "Next.js",
-        "Spring",
-        "Maven",
-        "PostgreSQL",
-        "Full Stack Development"
-      ],
-      "url": "https://caderno.ivanbarlem.com",
-      "github": "https://github.com/ivanbarlem/caderno"
     }
   ]
 }
