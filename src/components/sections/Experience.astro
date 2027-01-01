@@ -11,7 +11,7 @@ import { work } from "@cv";
         ({ name, startDate, endDate, position, summary, highlights }) => {
           const startYear = new Date(startDate).getFullYear();
           const endYear =
-            endDate != null ? new Date(endDate).getFullYear() : "Actual";
+            endDate != null ? new Date(endDate).getFullYear() : "Now";
 
           return (
             <li>
@@ -30,11 +30,9 @@ import { work } from "@cv";
                     </time>
                   </div>
                 </header>
-                <body>
-                  <div>
-                    <h6>{name}</h6>
-                  </div>
-                </body>
+                <div>
+                  <h6>{name}</h6>
+                </div>
 
                 <footer>
                   <p>{summary}</p>

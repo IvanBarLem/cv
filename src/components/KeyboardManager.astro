@@ -53,13 +53,13 @@ const profilesInfo = profiles.map(({ network, url }) => {
     title: `Visit ${network}`,
     url,
     icon,
-    hotkey: `ctrl+${firstLetter}`,
+    hotkey: `alt+${firstLetter}`,
   };
 });
 ---
 
 <footer id="normal-footer" class="no-print">
-  Press <kbd>Cmd</kbd> + <kbd>K</kbd> to open command palette.
+  Press <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd> to open command palette.
 </footer>
 
 <div id="footer-button" class="no-print">
@@ -114,10 +114,32 @@ const profilesInfo = profiles.map(({ network, url }) => {
       hotkey,
       section,
       handler: () => {
-        window.open(url, "_blank");
+        window.open(url, "_blank", "noopener,noreferrer");
       },
     };
   });
+  // hotkeypad only listens for Ctrl/Cmd and matches by letter alone, so the Alt
+  // shortcuts are handled here, with the palette open or closed.
+  document.addEventListener(
+    "keydown",
+    (event) => {
+      const command = parsedInfo.find(
+        ({ hotkey }) => event.code === `Key${hotkey.split("+")[1]}`,
+      );
+      if (!command) return;
+
+      if (event.ctrlKey || event.metaKey) {
+        // Leave Ctrl+L and Ctrl+G to the browser.
+        event.stopPropagation();
+      } else if (event.altKey) {
+        event.preventDefault();
+        hotkeypad.close();
+        window.open(command.url, "_blank", "noopener,noreferrer");
+      }
+    },
+    true,
+  );
+
   hotkeypad.setCommands([
     {
       id: "print",
@@ -152,15 +174,6 @@ const profilesInfo = profiles.map(({ network, url }) => {
 </script>
 
 <style>
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-
   @media (min-width: 601px) {
     #normal-footer {
       display: block;
@@ -201,13 +214,6 @@ const profilesInfo = profiles.map(({ network, url }) => {
     padding-block: 8px;
     text-align: center;
     font-size: 0.85rem;
-
-    view-timeline-name: --revealing;
-    view-timeline-axis: block;
-
-    animation: linear 0.3s fadeIn;
-    animation-timeline: --revealing;
-    animation-range: entry 100% cover 10%;
   }
 
   kbd {

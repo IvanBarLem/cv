@@ -5,7 +5,7 @@
     "image": "/me.webp",
     "email": "ivan.barrientos.lema@gmail.com",
     "url": "https://ivanbarlem.com",
-    "summary": "I have strong foundation in diverse technologies honning my skills in crafting effective solutions. I am a self-motivated professional with a strong work ethic and a commitment to excellence. I am a fast learner and a team player who thrives in a collaborative environment. I am passionate about web development and I am always looking for new challenges and opportunities to grow. I am a quick learner and I am always looking for new technologies to learn and master.",
+    "summary": "I have a strong foundation in diverse technologies and enjoy crafting effective solutions with them. I am a self-motivated professional with a strong work ethic and a commitment to excellence, a fast learner and a team player who thrives in a collaborative environment. I am passionate about web development and always looking for new challenges, technologies and opportunities to grow.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -32,7 +32,7 @@
       "position": "Product Developer Engineer",
       "startDate": "2023-05",
       "endDate": null,
-      "summary": "He has been part of the team that develops and maintains the Denodo Platform. We have dealt with very diverse areas, such as connectors to integrate sources, execution engine, query optimization, cache engine, monitoring and resource management...",
+      "summary": "I am part of the team that develops and maintains the Denodo Platform. I have worked on very diverse areas, such as connectors to integrate data sources, the execution engine, query optimization, the cache engine, monitoring and resource management.",
       "highlights": [
         "Leader in Data Integration",
         "Software Development",
@@ -95,13 +95,6 @@
       "summary": "Introduction: there is a wide variety of enteral nutrition and infant formulas preparations. When there is a need to find infomation on a product, only the infomation from industy is available. Comparison amomg products becomes then ardous. Objective: to describe the development of NEmecum as the first website that allows a directed and independent search for enteral nutrition products and infant formulas, currently available in Spain, and to evaluate the initial use of NEmecum."
     },
     {
-      "name": "NEmecum: digital tool to assist in prescribing and dispensing enteral nutrition formulas and infant formulae",
-      "publisher": "Nutrición Hospitalaria",
-      "releaseDate": "2023-10",
-      "url": "https://scielo.isciii.es/scielo.php?pid=S0212-16112023000600004&script=sci_abstract&tlng=en",
-      "summary": "There is a wide variety of enteral nutrition preparations and infant formulas. When product information is needed, only industry information is available. Comparison between products then becomes difficult."
-    },
-    {
       "name": "Pk-Pharm: Precision platform for customized drug dosing",
       "publisher": "University of A Coruña",
       "releaseDate": "2023-09",
@@ -119,7 +112,7 @@
     "name": "Dx-OPHTHA: Web platform for patient management and intelligent diagnosis in ophthalmologic images",
     "publisher": "University of A Coruña",
     "releaseDate": "2021-09",
-    "url": "https://ruc.udc.es/dspace/handle/2183/29849",
+    "url": "https://ruc.udc.es/entities/publication/77a8c040-e260-4ae5-ad2c-6799716c9f66",
     "summary": "Dx-OPHTHA has 3 integrated intelligent modules for the automatic analysis of ophthalmological images: (I) Analysis module according to the type of image capture device, (II) Pathological analysis module for OCT images and (III) Pathological analysis module for OCT-A images. On the other hand, Dx-OPHTHA also has different clinical management modules that complete its functionality."
   }],
   "awards": [
@@ -311,7 +304,7 @@
         "Ophthalmology",
         "Web Development"
       ],
-      "url": "https://ruc.udc.es/dspace/handle/2183/29849"
+      "url": "https://ruc.udc.es/entities/publication/77a8c040-e260-4ae5-ad2c-6799716c9f66"
     },
     {
       "name": "Pk-Pharm",
@@ -336,6 +329,18 @@
       ],
       "url": "https://cv.ivanbarlem.com",
       "github": "https://github.com/ivanbarlem/cv"
+    },
+    {
+      "name": "Trazo",
+      "status": "online",
+      "description": "Self-hosted task, project, support and code management for teams.",
+      "highlights": [
+        "TypeScript",
+        "React",
+        "PostgreSQL",
+        "Web Development"
+      ],
+      "url": "https://trazo.ivanbarlem.com"
     }
   ]
 }

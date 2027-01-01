@@ -46,16 +46,16 @@ import { projects } from "@cv";
                       class="github-code-link"
                       href={github}
                       target="_blank"
-                      title={`Open ${name} project`}
+                      rel="noopener noreferrer"
+                      title={`Open ${name} source code`}
+                      aria-label={`Open ${name} source code`}
                     >
                       <GitHub />
                     </a>
                   )}
                 </h3>
-                <p class="url">
-                  {url}
-                  <hr />
-                </p>
+                <p class="url">{url}</p>
+                <hr />
                 <p>{description}</p>
               </header>
               <footer>
@@ -74,7 +74,7 @@ import { projects } from "@cv";
 <style>
   ul {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
     gap: 1rem;
     margin-inline: -16px;
   }

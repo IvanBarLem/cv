@@ -12,8 +12,8 @@ Inspirated in <a href="https://github.com/midudev/minimalist-portfolio-json">min
 
 <div align="center">
 
-![GitHub issues](https://img.shields.io/github/issues/IvanBarLem/cv.ivanbarlem)
-![GitHub PRs](https://img.shields.io/github/issues-pr/IvanBarLem/cv.ivanbarlem)
+![GitHub issues](https://img.shields.io/github/issues/IvanBarLem/cv)
+![GitHub PRs](https://img.shields.io/github/issues-pr/IvanBarLem/cv)
 
 </div>
 
@@ -28,7 +28,7 @@ Inspirated in <a href="https://github.com/midudev/minimalist-portfolio-json">min
 1. **Clone repository.**
 
 ```bash
-git clone git@github.com:IvanBarLem/cv.ivanbarlem.git
+git clone git@github.com:IvanBarLem/cv.git
 ```
 
 2. **Install dependencies.**
